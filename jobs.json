@@ -137,5 +137,6 @@
       "upcoming": null
     }
   ],
-  "last_checked": "2026-12-23T07:33:15.849Z"
+  "last_checked": "2026-12-23T07:33:15.849Z",
+  "schema_version": 1
 }
