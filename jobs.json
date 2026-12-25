@@ -579,6 +579,23 @@
       "upcoming": null
     },
     {
+      "id": "hh:140471117",
+      "title": "Секретарь",
+      "company": "СиммтехБел (БелГринлайн)",
+      "url": "https://dreamjob.ru/employers/194254/vakansii/140471117",
+      "source": "Dream Job / Rabota.by",
+      "location": "Минск",
+      "salary": "1 500 BYN",
+      "schedule": "5/2, полная занятость",
+      "experience": "1–3 года",
+      "education": "Высшее образование не указано",
+      "education_status": "not_specified",
+      "category": "Документооборот",
+      "summary": "Регистрация и распределение корреспонденции, подготовка писем и запросов, копирование и сканирование, доставка документов и административная поддержка.",
+      "published": "2026-12-15",
+      "upcoming": null
+    },
+    {
       "id": "finder:476747222",
       "title": "Руководитель проектов / специалист по документообороту",
       "company": "Т16",
@@ -681,6 +698,6 @@
       "upcoming": null
     }
   ],
-  "last_checked": "2026-12-25T08:56:58.034Z",
+  "last_checked": "2026-12-25T11:57:56.680Z",
   "schema_version": 1
 }
